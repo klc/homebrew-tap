@@ -1,6 +1,6 @@
 cask "shellvibe" do
-  version "1.17.0"
-  sha256 "853d10f7217608506b2b8f068d24e486b28361dd63dbe293982f306f3041406f"
+  version "1.18.0"
+  sha256 "add3bbb78a66269ae2c9efbcc46e342540175e6c3cd5e9fec3eff340abea4d6b"
 
   url "https://github.com/klc/shellvibe/releases/download/v#{version}/ShellVibe-#{version}-macos.dmg"
   name "ShellVibe"
